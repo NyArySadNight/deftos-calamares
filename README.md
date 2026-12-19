@@ -1,4 +1,4 @@
-### Calamares: Distribution-Independent Installer Framework
+### Calamares: Distribution-Independent Installer Framework (DeftOS Fork)
 ---------
 
 [![GitHub release](https://img.shields.io/github/release/calamares/calamares.svg)](https://github.com/calamares/calamares/releases)
@@ -8,6 +8,8 @@
 
 | [Report a Bug](https://calamares.io/bugs/) | [Contribute](https://github.com/calamares/calamares/blob/master/HACKING.md) | [Translate](https://www.transifex.com/projects/p/calamares/) | Freenode (IRC): #calamares |
 |:-----------------------------------------:|:----------------------:|:-----------------------:|:--------------------------:|
+
+This is the **DeftOS** fork of Calamares, maintained at https://github.com/NyArySadNight/deftos-calamares.
 
 ### Dependencies
 
